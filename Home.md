@@ -230,7 +230,8 @@
 
 #### 凸包
 - POJ 1113 : Wall
-- POJ 1912 : A highway and the seven dwarfs POJ 3608 : Bridge Across Islands
+- POJ 1912 : A highway and the seven dwarfs 
+- POJ 3608 : Bridge Across Islands
 - POJ 2079 : Triangle
 - POJ 3246 : Game
 - POJ 3689 : Equations
@@ -260,7 +261,8 @@
 - POJ 2407 : Relatives
 - POJ 1286 : Necklace of Beads
 - POJ 2409 : Let it Bead
-- AOJ 2164 : Revenge of the Round Table AOJ 2214 : Warp Hall
+- AOJ 2164 : Revenge of the Round Table 
+- AOJ 2214 : Warp Hall
 
 ### 4-2 ゲームの必勝法を編み出せ!
 
